@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   terraform-prod:
-    uses: contoso-bank/platform-workflows/.github/workflows/terraform.yml@v1
+    uses: ado-gh-sandbox/platform-workflows/.github/workflows/terraform.yml@v1
     with:
       terraform-version: "1.9.5"
       working-directory: terraform
