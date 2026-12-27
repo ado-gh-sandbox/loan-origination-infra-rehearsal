@@ -1,0 +1,12 @@
+# Repository settings for the standard workflow. Written by Pipeline Factory.
+# Edit values here and regenerate; the factory re-renders the workflow from them.
+standard: enterprise-aws@1.0.0
+type: terraform
+replaces: [loan-origination-infra]
+settings:
+  terraform_version: 1.9.5
+  working_directory: terraform
+environments:
+  prod: {role: gh-loan-origination-infra-prod, reviewers: [lending-leads, change-management]}
+decisions:
+  - {id: D07, capability: pool.self-hosted, decision: map, rule: R-01}
